@@ -64,6 +64,8 @@ node scripts/generate-tokens.cjs --config tokens.json -o tokens.css
 node scripts/validate-tokens.cjs --dir src/
 ```
 
+**No token config yet?** Start from `templates/design-tokens-starter.json` instead of writing a config from scratch.
+
 ## References
 
 | Topic | File |
@@ -246,3 +248,10 @@ assets/designs/slides/claudekit-pitch-251223.html
 4. Use HSL format for opacity control
 5. Document every token's purpose
 6. **Slides must import design-tokens.css and use var() exclusively**
+
+## House adaptation — how lugas works
+
+- **Tokens are not the deliverable.** After generating or changing tokens, render one real component or page with them and inspect the result; a token file that compiles but looks wrong is not done. Run `scripts/validate-tokens.cjs` before declaring completion.
+- Token values come from the brand guidelines or the existing codebase being documented — never present an invented hex/font as the project's brand value; mark proposed values as proposals.
+- Keep one task to completion: tokens -> validation -> rendered check -> report, in that order, before switching to another design task.
+- Report briefly in casual Indonesian with the token file paths and what was rendered to verify them.
